@@ -1,0 +1,4 @@
+interface:
+  display_name: "AllBuy-H3 Image Skill"
+  short_description: "融合 H3 官方规则与 AllBuy 实测经验，生成文生、复刻及编辑提示词"
+  default_prompt: "使用 $allbuy-h3-image-skill，按我的目标生成可直接使用的 H3 图像提示词；优化已有提示词时只调整已确认的缺陷。"
